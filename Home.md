@@ -1,6 +1,6 @@
 Chopstick is a mobile-first responsive framework written in Sass. It uses the ITCSS architecture and BEMit naming methodology. It is build to enable you to quickly create custom design systems.
 
-## Why do we make tge Chopstick framework
+## Why do we make the Chopstick framework
 - Maintain sensible defaults
 - Enforce a global coding style
 - Create a scalable system for both small and big web projects
