@@ -1,0 +1,2 @@
+- [Bower](http://bower.io/) as a package manager
+- [Sass](http://sass-lang.com/) as a scss preprocessor
